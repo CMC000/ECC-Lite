@@ -1,0 +1,12 @@
+{
+  "name": "{{PROJECT_SLUG}}",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "{{PROJECT_SLUG}}": "src/cli.js" },
+  "scripts": {
+    "test": "node --test",
+    "build": "node --check src/cli.js"
+  },
+  "engines": { "node": ">=20" }
+}

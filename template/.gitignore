@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+out/
+coverage/
+.next/
+.venv/
+__pycache__/
+*.log
+.env
+.env.*
+.DS_Store
+# Harness Lite scratch files and markers (memory files themselves ARE committed)
+.work/
+.claude/memory/.handoff-stale
+.claude/settings.local.json
